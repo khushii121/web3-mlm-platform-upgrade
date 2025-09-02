@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background: black;
+    --background-sidebar: #1c1c1c;
+    --btn-dashboard: #121212;
+    --text: white;
+    --secondary-text: #acacac;
+    --primary: #ffc100;
+    --accent: #ffe79d;
+    --red: #fe3300;
+    --green: #003c09;
+    --light-green: #33ff00;
+    --secondary-stroke: #535353;
+    --item-background: rgba(40, 40, 40, 1);
+}
+
+body {
+    font-family: var(--font-inter);
+    font-weight: 400;
+    font-size: clamp(14px, 2dvw, 16px);
+    color: var(--text);
+    background: var(--background);
+}
+
+@layer components {
+    .yellow-button {
+        padding: 0.5rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: 0.5rem;
+        cursor: pointer;
+        color: black;
+        background: linear-gradient(90deg, var(--primary) 30%, var(--accent));
+        border-radius: 0.5rem;
+    }
+    /* Baaki saare custom styles yahan aa sakte hain */
+}
